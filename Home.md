@@ -79,3 +79,4 @@ Here you will find all my learning experiences from the [Summer 2026 program](ht
 
 ***
 
+![](https://github.com/jeffyu-DRSOA/AICampusChampions/blob/main/images/Mod1image.jpg)
