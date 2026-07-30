@@ -219,7 +219,7 @@ The NIST AI RMF is more immediately actionable for my role. GOVERN 1.5, MAP 2.2,
 | <br> How: in the syllabus, and announced in class. |
 | <br> To whom: the students taking this class.|
 
-| REVIEW DATE: _______________ (must be within 12 months of effective date) OWNER OF THIS <br> GUIDELINE (role, not person's name):|
+| REVIEW DATE:  (must be within 12 months of effective date) OWNER OF THIS <br> GUIDELINE (role, not person's name):|
 | :-- |
 | <br> Review Date: May 15, 2027 |
 | <br> Owner: Association director of the School of Accountancy |
