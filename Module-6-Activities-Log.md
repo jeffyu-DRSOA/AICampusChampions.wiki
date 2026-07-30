@@ -1,0 +1,314 @@
+## Becoming an AI Campus Champion — Design, Leadership, and Action - Capstone Project
+
+***
+
+### Reading 1: [Cultivating Communities of Practice](https://facilitateadultlearning.pbworks.com/f/7Principles_CoP.pdf) — Chapter 1 Excerpt (Wenger, McDermott & Snyder, 2002)
+
+**Guided reading questions — annotate answers as you go:** <br>
+* **Q1:** What are the three structural elements of a community of practice? Using these three elements, describe whether the AI Campus Champions workshop cohort currently meets the definition of a CoP — or falls short on one or more elements.
+* **Answer:** The three structural elements of a community of practice (CoP) are the domain (the shared area of interest), the community (the web of enduring relationships), and the practice (the shared body of knowledge and tools). While the AI Campus Champions workshop cohort currently shares a domain and is developing a practice through shared tools and techniques, it may fall short of being a full CoP if it lacks enduring relationships that extend beyond the formal workshop structure. To meet the definition, the cohort must move from a temporary training group to a self-directed institution where members interact regularly to steward their collective learning and "aliveness".
+
+* **Q2:** Wenger et al. distinguish between 'core members' (active contributors), 'active members' (regular participants), and 'peripheral members' (observers). How should an AI Campus Champion initiative accommodate all three participation levels without requiring
+everyone to become a core member?
+* **Answer:** To accommodate varying levels of engagement, an AI Campus Champion initiative should "build benches" that allow peripheral members to stay connected through low-risk activities like observation or one-on-one networking. Rather than forcing equal participation, the initiative should "build a fire in the center" by creating high-value activities that naturally draw people in while allowing them to drift between core, active, and peripheral roles as their interests and time allow. This approach ensures that peripheral members feel like full members without being "entangled" in projects, while active members are given limited leadership roles to deepen their engagement.
+
+* **Q3:** The book argues that CoPs cannot be mandated — they must be cultivated. What are the implications for how an AI Campus Champion at a university should propose an AI literacy initiative to leadership? What language would create space for cultivation rather than
+imposing a mandate?
+* **Answer:** Because a CoP’s "aliveness" cannot be dictated, an AI Champion should propose an initiative as an evolutionary process to be shepherded rather than a top-down structure to be implemented. Proposing the initiative as a "catalyst" for existing personal networks allows leadership to see it as a way to "bring out the community's own internal direction". Effective language should focus on "inviting" interaction and "opening a dialogue" between inside and outside perspectives, positioning the initiative as an organic way to leverage dormant capabilities rather than an imposed administrative requirement.
+
+* **Q4:** Wenger et al. identify 'knowledge stewarding' as a key CoP function — the active curation and sharing of the community's knowledge. What knowledge management structures (shared resources, meeting rhythms, documentation practices) would an AI Campus Champion network need to function as a genuine CoP?
+* **Answer:** To function as a genuine CoP, an AI network requires structures that balance public and private spaces, such as regular problem-solving meetings complemented by "back-channel" one-on-one networking facilitated by a community coordinator. The network must establish a rhythm or "beat"—a predictable tempo of events like teleconferences or workshops—that fosters a sense of movement and common adventure. Documentation practices should focus on "knowledge stewarding" by capturing the underlying logic of projects and "half-baked ideas" shared in "neutral places," allowing the community’s potential value to emerge over time.
+
+**Key terms — write your own definition after reading:** <br>
+| Term | Your definition (in your own words) |
+| :-- | :-- |
+| **Community of practice** | A voluntary, organic, and self-directed human institution built upon a web of enduring relationships among individuals who interact regularly to share knowledge, solve problems, and steward collective learning within a shared domain. | 
+| **Domain (CoP)** | The shared area of interest and expertise that defines the focus of a community of practice. |
+| **Community (CoP)** | A web of enduring relationships and diverse levels of participation that foster trust, collective identity, and a sense of "aliveness" through interactions in both public and private spaces.  |
+| **Practice (CoP)** | The shared body of knowledge, tools, and techniques that members develop and steward together to address the specific challenges and emerging ideas within their domain. |
+| **Knowledge stewardship** | The collaborative and internal process through which a community of practice develops, maintains, and guides the evolution of its shared expertise and tools to realize the latent potential of emerging ideas and support long-term organizational renewal. |
+| **Legitimate peripheral <br> participation** | A foundational learning process where newcomers engage peripherally in a community's activities through low-risk tasks, providing them with opportunities to observe and learn from masters and more experienced practitioners. |
+
+
+### Reading 2: [A revision of Bloom's taxonomy: An overview](https://www.ou.edu/content/dam/assessment/docs/Theory%20Into%20Practice.pdf) (Krathwohl, 2002)
+
+**Guided reading questions — annotate answers as you go:** <br>
+*  **Q1:** Map the six workshop modules to the six levels of Bloom's Revised Taxonomy. For each module, identify the primary cognitive process level targeted and one learning objective verb from that module that matches the taxonomy's recommended verbs.
+* **Answer:**
+
+* **Q2:** The original Bloom's taxonomy (Bloom, 1956) used nouns (Knowledge, Comprehension, Application...); Anderson & Krathwohl revised it to use verbs (Remember, Understand, Apply...). Why does the verb formulation produce more measurable learning objectives?
+* **Answer:** The verb formulation in the revised Taxonomy produces more measurable learning objectives because it shifts the focus from abstract categories to the specific mental operations or actions students are expected to perform. By using verbs such as Remember, Understand, Apply, Analyze, Evaluate, and Create, the framework aligns with the actual language teachers use when describing learning goals and instructional work. These verbs provide a concrete basis for determining the congruence between an objective, the classroom activity, and the assessment. This action-oriented approach allows educators to clearly identify what a student must demonstrate, thereby making the intended learning outcome observable and quantifiable.
+
+* **Q3:** Anderson & Krathwohl add a fourth knowledge type — Metacognitive Knowledge — to the three in Bloom's original (Factual, Conceptual, Procedural). What is metacognitive knowledge? Give one example of a learning outcome in your professional domain that targets metacognitive knowledge.
+* **Answer:** Meacognitive knowledge is knowledge about cognition in general as well as awareness of and knowledge about one’s own cognition, encompassing strategic knowledge, knowledge about cognitive tasks, and self-knowledge. An example of a learning outcome in my professional domain that targets metacognitive knowledge is: "I will evaluate my own instructional habits to identify personal cognitive biases and select appropriate strategies to mitigate them." This targets self-knowledge (awareness of one's own cognition and biases) and strategic knowledge (knowing which techniques to use to improve performance). 
+
+* **Q4:** When designing an AI literacy learning experience for your colleagues, at which Bloom's level would you start — and why? What evidence from this workshop's design would you cite to justify your choice?
+* **Answer:**
+
+**Key terms — write your own definition after reading:** <br>
+| Term | Your definition (in yopur own words) |
+| :-- | :-- |
+| **Cognitive process dimension** | The verb-based component of an educational objective that describes the mental operations or actions that students are expected to perform on subject matter content. It is categorized into six levels: Remember, Understand, Apply, Analyze, Evaluate, and Create. | 
+| **Knowledge dimension** | The noun-based component of the revised Taxonomy that classifies the subject matter content of an educational objective into four distinct categories: Factual, Conceptual, Procedural, and Metacognitive knowledge. |
+| **Learning objective verb** | Remember, Understand, Apply, Analyze, Evaluate, and Create. |
+| **Metacognitive knowledge** | Knowledge about cognition in general as well as awareness of and knowledge about one’s own cognition, encompassing strategic knowledge, knowledge about cognitive tasks, and self-knowledge. |
+| **Bloom's Revised Taxonomy** | A two-dimensional framework that classifies educational goals by crossing the Knowledge dimension with the Cognitive Process dimension to facilitate communication, curriculum planning, and assessment alignment. |
+| **Measurable learning objective** | A clear statement of intended student learning that specifies both the subject matter content (the noun) and the mental operation (the verb) to be performed, providing a basis for determining the congruence of activities and assessments in a curriculum. |
+
+
+
+***
+
+## Self-Paced Tasks
+
+### Task 1: Task 1: AI Adoption Initiative Design Canvas [90 min]
+
+**Step-by-step instructions:** <br>
+1. Review your Module 3 Workflow Canvas (Task 4) and your Module 5 Unit
+Guideline Draft (Task 4). Both are inputs to this canvas.
+2. Complete all seven sections of the canvas below. Write in sequence — Section 2
+(Target Audience) before all others, since you cannot design for people you have not
+described.
+3. **SECTION 1 — Problem Statement** (50 words max): What specific gap,
+inefficiency, or opportunity is this initiative addressing? For whom? At what scale?
+4. **SECTION 2 — Target Audience:** Name, role(s), current AI fluency level (1–5),
+what they need from this initiative, and one concern they are likely to have.
+5. **SECTION 3 — AI Tools and Approach:** For each tool you plan to use, specify:
+tool name, modality, rationale, data sensitivity classification, and institutional approval
+status.
+6. **SECTION 4 — Ethical Safeguards:** For each significant risk, name: the risk, the
+safeguard mechanism, and who is responsible for implementing it.
+7. **SECTION 5 — Equity Considerations:** Which groups might benefit less or face
+higher barriers? Name at least two specific populations and one adjustment per
+population.
+8. **SECTION 6 — Success Metrics:** For each metric, specify: what is measured,
+how it is measured, the measurement timeline, and the minimum acceptable threshold.
+9. **SECTION 7 — Rollout Plan — First Three Steps:** For each step: what happens,
+who does it, what resource is needed, and by what date.
+10. After completing the canvas, write a 50-word 'elevator pitch' for this initiative — a
+version you could say in 30 seconds to a provost in an elevator.
+
+**AI Adoption Initiative Design Canvas — complete all seven sections:**
+| SECTION 1 — PROBLEM STATEMENT (50 words max — be specific about the gap, the <br> population, and the scale): |
+| :-- |
+| <br> |
+| <br> |
+| <br> |
+
+| SECTION 2 — TARGET AUDIENCE Role(s):, AI fluency (1–5):,  What they need:,  Key concern <br> they have: |
+| :-- |
+| <br> |
+| <br> |
+| <br> |
+
+| SECTION 3 — AI TOOLS AND APPROACH Tool,  Modality,  Rationale,  Data sensitivity, <br> Institutionally approved? Y/N/Pending: |
+| :-- |
+| <br> |
+| <br> |
+| <br> |
+| <br> |
+
+| SECTION 4 — ETHICAL SAFEGUARDS Risk, Safeguard mechanism,  Responsible party: |
+| :-- |
+| <br> |
+| <br> |
+| <br> |
+| <br> |
+
+| SECTION 5 — EQUITY CONSIDERATIONS - Population 1 who may benefit less or face higher <br> barriers, Adjustment: Population 2,  Adjustment: |
+| :-- |
+| <br> |
+| <br> |
+| <br> |
+| <br> |
+
+| SECTION 6 — SUCCESS METRICS Metric,  How measured,  Timeline,  Minimum acceptable <br> threshold: |
+| :-- |
+| <br> |
+| <br> |
+| <br> |
+| <br> |
+
+| SECTION 7 — ROLLOUT: FIRST THREE STEPS Step 1: What,  Who, Resource needed, By <br> when:,  Step 2: What, Who, Resource needed, By when:,  Step 3: What, Who, Resource needed, <br> By when: |
+| :-- |
+| <br> |
+| <br> |
+| <br> |
+| <br> |
+| <br> |
+| <br> |
+
+| 30-SECOND ELEVATOR PITCH (50 words max — write it last): |
+| :-- |
+| <br> |
+| <br> |
+| <br> |
+
+
+### Task 2: Stakeholder Communication — One-Page Introduction [30 min]
+
+
+**Step-by-step instructions:** <br>
+1. Choose your format: professional email (recommended, 200–250 words), one-page brief, or informal flyer.
+2. Identify your specific recipient: a named colleague (or role) who does not know about your initiative and is likely skeptical but open.
+3. Complete the communication structure template below before writing connected prose.
+4. **HOOK:** Open with the PROBLEM your audience already feels — not with AI as the solution. One to two sentences.
+5. **INITIATIVE DESCRIPTION:** Describe what you are proposing in three sentences maximum. Use plain language — no jargon.
+6. **ANTICIPATED OBJECTION + HONEST RESPONSE:** Address the most likely concern directly and honestly in two to three sentences.
+7. **CALL TO ACTION:** Request one specific, low-stakes next step. It should take your recipient less than 15 minutes to complete.
+8. Write the connected prose version in the space below. Count words. Stay within 200–250 if email; 300 max for a brief.
+
+
+**Communication Structure Template:** <br>
+| FORMAT: [ ] Email [ ] Brief [ ] Flyer,  RECIPIENT (role description): ___________________ |
+| :-- |
+| <br> |
+
+| HOOK — the problem my audience already feels (1–2 sentences, NO mention of AI yet): |
+| :-- |
+| <br> |
+| <br> |
+ 
+| INITIATIVE DESCRIPTION (3 sentences maximum — what, for whom, why now): |
+| :-- |
+| <br> |
+| <br> |
+| <br> |
+ 
+
+| ANTICIPATED OBJECTION (the concern my audience is most likely to have): MY RESPONSE <br> (honest, not dismissive): |
+| :-- |
+| <br> |
+| <br> |
+| <br> |
+| <br> |
+| <br> |
+
+
+| CALL TO ACTION (specific, low-stakes, takes < 15 minutes for the recipient): |
+| :-- |
+| <br> |
+| <br> |
+
+| FULL COMMUNICATION DRAFT (word count at end: ___ / 200–250): |
+| :-- |
+| <br> |
+| <br> |
+| <br> |
+| <br> |
+| <br> |
+| <br> |
+| <br> |
+| <br> |
+| <br> |
+| <br> |
+| <br> |
+| <br> |
+
+
+
+### Task 3: Peer Initiative Review — Four-Dimension Rubric [30 min]
+
+**Step-by-step instructions:** <br>
+1. Exchange your Module 6 Task 1 Initiative Design Canvas with one peer via the course forum before the synchronous session.
+2. Read your peer's canvas completely before writing any feedback.
+3. Score the canvas on all four dimensions below. For each dimension: provide a score (1–5), one sentence citing specific evidence from the canvas, and one sentence of concrete suggestion.
+4. **Dimension 1 — PROBLEM CLARITY:** Is the problem statement specific, bounded, and recognizable to its target audience?
+5. **Dimension 2 — EVIDENCE-DESIGN ALIGNMENT:** Are tool selections, pedagogical approaches, and safeguards grounded in evidence from the workshop readings?
+6. **Dimension 3 — EQUITY TREATMENT:** Does the design explicitly address which populations might benefit less, with concrete adjustments per population?
+7. **Dimension 4 — FEASIBILITY:** Are the first three steps executable with realistic resources and achievable timelines?
+8. Write one genuine open question for your peer — something you do not understand about the design or a risk you perceive that is not addressed.
+9. Post your feedback before the synchronous session. Your peer will bring your feedback to the design studio.
+
+**Peer Review Form — Reviewer name: ___ Initiative reviewed (title): ___** <br>
+| DIMENSION 1 — PROBLEM CLARITY Score (1–5): ___.  Evidence from the canvas (specific <br> quote or reference): Concrete suggestion for improvement: |
+| :-- |
+| <br> |
+| <br> |
+| <br> |
+| <br> |
+
+
+| DIMENSION 2 — EVIDENCE-DESIGN ALIGNMENT Score (1–5): ___. Evidence from the canvas: <br> Concrete suggestion (which workshop reading or finding could strengthen this section): |
+| :-- |
+| <br> |
+| <br> |
+| <br> |
+| <br> |
+
+| DIMENSION 3 — EQUITY TREATMENT Score (1–5): ___.  Evidence from the canvas: Concrete <br> suggestion (which population or equity dimension is under-addressed): |
+| :-- |
+| <br> |
+| <br> |
+| <br> |
+| <br> |
+
+| DIMENSION 4 — FEASIBILITY Score (1–5): ___.  Evidence from the canvas (specific step you <br> are evaluating): Concrete suggestion (what resource or dependency is missing): |
+| :-- |
+| <br> |
+| <br> |
+| <br> |
+| <br> |
+
+| OPEN QUESTION for your peer (something you genuinely do not understand or a risk you <br> perceive): |
+| :-- |
+| <br> |
+| <br> |
+| <br> |
+| <br> |
+
+
+
+### Task 4: 90-Day AI Campus Champion Action Plan + Concept Map Revision [30 min]
+
+
+**Step-by-step instructions:** <br>
+1. **PART A — 90-Day Action Plan (20 min):** Complete the three-horizon table below. Name specific people, specific resources, and specific dates — not roles or general resources.
+2. Days 1–30: Actions executable with existing resources, without anyone else's permission. What can you do THIS WEEK?
+3. Days 31–60: Actions requiring collaboration or coordination. Who will you contact? What conversation will you initiate?
+4. Days 61–90: Actions that build on what Days 1–60 established. What will your initiative look like by the end of Week 12?
+5. For each horizon, identify one specific barrier and your planned response to it.
+6. Post your 90-day plan to the course forum and request cohort feedback using the format: 'What is one enabler you see in this plan? What is one blocker you anticipate?'
+7. **PART B — Concept Map Revision (10 min):** Open your Week 1 concept map file.
+8. Add at least 5 new nodes drawn from Modules 2–6 (e.g., hallucination, fairness framework, jagged frontier, stochastic parrot, AI RMF, community of practice).
+9. Annotate at least 3 existing connections with evidence from workshop readings (e.g., 'Foundation Model → LLM: all frontier LLMs are foundation models [Bommasani et al., 2021, p.3]').
+10. Add at least 2 new connections linking technical dimensions (Modules 1–2) to ethical/governance dimensions (Modules 4–5).
+11. Export the revised map with a new filename: 'ConceptMap_Week6_YourName.png'. Post both the Week 1 and Week 6 versions to the forum.
+
+**90-Day AI Campus Champion Action Plan:** <br>
+| DAYS 1–30 — Immediate actions (executable this week with existing resources): Action 1: , <br> Action 2: ,  Collaborator (named person): , Resource needed: ,  Barrier + Response: |
+| :-- |
+| <br> |
+| <br> |
+| <br> |
+| <br> |
+| <br> |
+
+| DAYS 31–60 — Collaborative actions (require coordination with others): Action 1: , Action 2: , <br> Collaborator (named person): , Resource needed: ,  Barrier + Response: |
+| :-- |
+| <br> |
+| <br> |
+| <br> |
+| <br> |
+| <br> |
+
+| DAYS 61–90 — Building actions (depend on Days 1–60 outcomes): Action 1: , Action 2: , <br> Collaborator (named person): , Resource needed: , Barrier + Response: |
+| :-- |
+| <br> |
+| <br> |
+| <br> |
+| <br> |
+| <br> |
+
+| ONE SENTENCE describing what you will have created, changed, or established by Day 90: |
+| :-- |
+| <br> |
+| <br> |
+
+| CONCEPT MAP REVISION NOTES — list the 5+ new nodes added and 3+ annotated <br> connections: |
+| :-- |
+| <br> |
+| <br> |
+| <br> |
+| <br> |
+| <br> |
