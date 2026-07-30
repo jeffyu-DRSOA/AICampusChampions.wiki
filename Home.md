@@ -18,8 +18,8 @@ Here you will find all my learning experiences from the [Summer 2026 program](ht
 
 **Products:**
 
-* [Tasks: Notes and Answers](https://github.com/jeffyu-DRSOA/AICampusChampions/wiki/Module-1-Activities-Log)
-* [Concept Map](https://github.com/jeffyu-DRSOA/AICampusChampions/blob/main/images/ConceptMap_Week1_JeffYu.png), created using Mermaid Live Editor. 
+* [**Tasks: Notes and Answers**](https://github.com/jeffyu-DRSOA/AICampusChampions/wiki/Module-1-Activities-Log)
+* [**Concept Map**](https://github.com/jeffyu-DRSOA/AICampusChampions/blob/main/images/ConceptMap_Week1_JeffYu.png), created using Mermaid Live Editor. 
 * [Reflection on what I learned](https://github.com/jeffyu-DRSOA/AICampusChampions/wiki/Reflections-for-Module-1)
 
 ### Module 2: Generative AI
@@ -28,7 +28,7 @@ Here you will find all my learning experiences from the [Summer 2026 program](ht
 
 **Products:**
 
-* [Tasks: Notes and Answers](https://github.com/jeffyu-DRSOA/AICampusChampions/wiki/Module-2-Activities-Log)
+* [**Tasks: Notes and Answers**](https://github.com/jeffyu-DRSOA/AICampusChampions/wiki/Module-2-Activities-Log)
 
 
 ### Module 3: AI for Productivity
@@ -37,7 +37,7 @@ Here you will find all my learning experiences from the [Summer 2026 program](ht
 
 **Products:**
 
-* [Tasks: Notes and Answers](https://github.com/jeffyu-DRSOA/AICampusChampions/wiki/Module-3-Activities-Log)
+* [**Tasks: Notes and Answers**](https://github.com/jeffyu-DRSOA/AICampusChampions/wiki/Module-3-Activities-Log)
 
 
 ### Module 4: Critical Thinking About AI
@@ -46,7 +46,7 @@ Here you will find all my learning experiences from the [Summer 2026 program](ht
 
 **Products:**
 
-* [Tasks: Notes and Answers](https://github.com/jeffyu-DRSOA/AICampusChampions/wiki/Module-4-Activities-Log)
+* [**Tasks: Notes and Answers**](https://github.com/jeffyu-DRSOA/AICampusChampions/wiki/Module-4-Activities-Log)
 
 
 ### Module 5: AI Governance
@@ -55,7 +55,7 @@ Here you will find all my learning experiences from the [Summer 2026 program](ht
 
 **Products:**
 
-* [Tasks: Notes and Answers](https://github.com/jeffyu-DRSOA/AICampusChampions/wiki/Module-5-Activities-Log)
+* [**Tasks: Notes and Answers**](https://github.com/jeffyu-DRSOA/AICampusChampions/wiki/Module-5-Activities-Log)
 
 
 
@@ -65,7 +65,7 @@ Here you will find all my learning experiences from the [Summer 2026 program](ht
 
 **Products:**
 
-* [Tasks: Notes and Answers](https://github.com/jeffyu-DRSOA/AICampusChampions/wiki/Module-6-Activities-Log)
+* [**Tasks: Notes and Answers**](https://github.com/jeffyu-DRSOA/AICampusChampions/wiki/Module-6-Activities-Log)
 
 
 ****
