@@ -20,7 +20,7 @@ Here you will find all my learning experiences from the [Summer 2026 program](ht
 
 * [Concept Map](https://github.com/jeffyu-DRSOA/AICampusChampions/blob/main/images/ConceptMap_Week1_JeffYu.png), created using Mermaid Live Editor. We were asked to elaborate a Concept Map connecting several topics (Artificial Intelligence, Machine Learning, Deep Learning, Foundation Models, LLMs, Generative AI, .. )
 * [Tasks: Notes and Answers](https://github.com/jeffyu-DRSOA/AICampusChampions/wiki/Module-1-Activities-Log)
-* [Reflection on what I learned](https://github.com/jeffyu-DRSOA/AICampusChampions/wiki/Module-1-reflections)
+* [Reflection on what I learned](https://github.com/jeffyu-DRSOA/AICampusChampions/wiki/Reflections-for-Module-1)
 
 ### Module 2: Generative AI
 
@@ -31,27 +31,27 @@ Here you will find all my learning experiences from the [Summer 2026 program](ht
 * [Tasks: Notes and Answers](https://github.com/jeffyu-DRSOA/AICampusChampions/wiki/Module-2-Activities-Log)
 
 
-### Module 3: Generative AI
+### Module 3: AI for Productivity
 
-[**Learning materials**](https://github.com/UA-AI2S/AI-Champions/wiki/Module-3:-Generative-AI)
+[**Learning materials**](https://github.com/UA-AI2S/AI-Champions/wiki/Module-3:-AI-for-Productivity)
 
 **Products:**
 
 * [Tasks: Notes and Answers](https://github.com/jeffyu-DRSOA/AICampusChampions/wiki/Module-3-Activities-Log)
 
 
-### Module 4: Generative AI
+### Module 4: Critical Thinking About AI
 
-[**Learning materials**](https://github.com/UA-AI2S/AI-Champions/wiki/Module-4:-Generative-AI)
+[**Learning materials**](https://github.com/UA-AI2S/AI-Champions/wiki/Module-4:-Critical-Thinking-About-AI)
 
 **Products:**
 
 * [Tasks: Notes and Answers](https://github.com/jeffyu-DRSOA/AICampusChampions/wiki/Module-4-Activities-Log)
 
 
-### Module 5: Generative AI
+### Module 5: AI Governance
 
-[**Learning materials**](https://github.com/UA-AI2S/AI-Champions/wiki/Module-5:-Generative-AI)
+[**Learning materials**](https://github.com/UA-AI2S/AI-Champions/wiki/Module-5:-AI-Governance)
 
 **Products:**
 
@@ -59,9 +59,9 @@ Here you will find all my learning experiences from the [Summer 2026 program](ht
 
 
 
-### Module 6: Generative AI
+### Module 6: Becoming an AI Campus Champion
 
-[**Learning materials**](https://github.com/UA-AI2S/AI-Champions/wiki/Module-6:-Generative-AI)
+[**Learning materials**](https://github.com/UA-AI2S/AI-Champions/wiki/Module-6:-Becoming-an-AI-Campus-Champion)
 
 **Products:**
 
