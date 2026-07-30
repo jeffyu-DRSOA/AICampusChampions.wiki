@@ -10,25 +10,63 @@ My research focuses on the economic effects of financial reporting and disclosur
 
 ***
 
-Here you will find all my learning experiences from the [Summer 2026 program](https://github.com/jieweiyu-ua/AICampusChampions/wiki).
+Here you will find all my learning experiences from the [Summer 2026 program](https://github.com/jeffyu-DRSOA/AICampusChampions/wiki).
 
 ### Module 1: AI Foundations
 
-[**Module 1 learning materials**](https://github.com/jieweiyu-ua/AI-Champions/wiki/Module-1:-AI-Foundations)
+[**Learning materials**](https://github.com/UA-AI2S/AI-Champions/wiki/Module-1:-AI-Foundations)
 
 **Products:**
 
-* [Concept Map](https://github.com/jieweiyu-ua/AICampusChampions/blob/main/images/ConceptMap_Week1_JeffYu.png), created using Mermaid Live Editor. We were asked to elaborate a Concept Map connecting several topics (Artificial Intelligence, Machine Learning, Deep Learning, Foundation Models, LLMs, Generative AI, .. )
-* [Tasks: Notes and Answers](https://github.com/jieweiyu-ua/AICampusChampions/wiki/Module-1-Activities-Log)
-* [Reflection on what I learned](https://github.com/jieweiyu-ua/AICampusChampions/wiki/Module-1-reflections)
+* [Concept Map](https://github.com/jeffyu-DRSOA/AICampusChampions/blob/main/images/ConceptMap_Week1_JeffYu.png), created using Mermaid Live Editor. We were asked to elaborate a Concept Map connecting several topics (Artificial Intelligence, Machine Learning, Deep Learning, Foundation Models, LLMs, Generative AI, .. )
+* [Tasks: Notes and Answers](https://github.com/jeffyu-DRSOA/AICampusChampions/wiki/Module-1-Activities-Log)
+* [Reflection on what I learned](https://github.com/jeffyu-DRSOA/AICampusChampions/wiki/Module-1-reflections)
 
 ### Module 2: Generative AI
 
-[**Module 2 learning materials**](https://github.com/UA-AI2S/AI-Champions/wiki/Module-2:-Generative-AI)
+[**Learning materials**](https://github.com/UA-AI2S/AI-Champions/wiki/Module-2:-Generative-AI)
 
 **Products:**
 
-* [Tasks: Notes and Answers](https://github.com/jieweiyu-ua/AICampusChampions/wiki/Module-2-Activities-Log)
+* [Tasks: Notes and Answers](https://github.com/jeffyu-DRSOA/AICampusChampions/wiki/Module-2-Activities-Log)
+
+
+### Module 3: Generative AI
+
+[**Learning materials**](https://github.com/UA-AI2S/AI-Champions/wiki/Module-3:-Generative-AI)
+
+**Products:**
+
+* [Tasks: Notes and Answers](https://github.com/jeffyu-DRSOA/AICampusChampions/wiki/Module-3-Activities-Log)
+
+
+### Module 4: Generative AI
+
+[**Learning materials**](https://github.com/UA-AI2S/AI-Champions/wiki/Module-4:-Generative-AI)
+
+**Products:**
+
+* [Tasks: Notes and Answers](https://github.com/jeffyu-DRSOA/AICampusChampions/wiki/Module-4-Activities-Log)
+
+
+### Module 5: Generative AI
+
+[**Learning materials**](https://github.com/UA-AI2S/AI-Champions/wiki/Module-5:-Generative-AI)
+
+**Products:**
+
+* [Tasks: Notes and Answers](https://github.com/jeffyu-DRSOA/AICampusChampions/wiki/Module-5-Activities-Log)
+
+
+
+### Module 6: Generative AI
+
+[**Learning materials**](https://github.com/UA-AI2S/AI-Champions/wiki/Module-6:-Generative-AI)
+
+**Products:**
+
+* [Tasks: Notes and Answers](https://github.com/jeffyu-DRSOA/AICampusChampions/wiki/Module-6-Activities-Log)
+
 
 ****
 
