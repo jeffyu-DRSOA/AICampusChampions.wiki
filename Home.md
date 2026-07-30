@@ -77,6 +77,5 @@ Here you will find all my learning experiences from the [Summer 2026 program](ht
 * [AI Tools & Tutorials](https://github.com/UA-AI2S/AI-Champions/wiki/AI-Tools--&-Tutorials)
 
 
-***
-
 ![](https://github.com/jeffyu-DRSOA/AICampusChampions/blob/main/images/Mod1image.jpg)
+***
