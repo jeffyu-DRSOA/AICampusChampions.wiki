@@ -18,8 +18,8 @@ Here you will find all my learning experiences from the [Summer 2026 program](ht
 
 **Products:**
 
-* [Concept Map](https://github.com/jeffyu-DRSOA/AICampusChampions/blob/main/images/ConceptMap_Week1_JeffYu.png), created using Mermaid Live Editor. We were asked to elaborate a Concept Map connecting several topics (Artificial Intelligence, Machine Learning, Deep Learning, Foundation Models, LLMs, Generative AI, .. )
 * [Tasks: Notes and Answers](https://github.com/jeffyu-DRSOA/AICampusChampions/wiki/Module-1-Activities-Log)
+* [Concept Map](https://github.com/jeffyu-DRSOA/AICampusChampions/blob/main/images/ConceptMap_Week1_JeffYu.png), created using Mermaid Live Editor. We were asked to elaborate a Concept Map connecting several topics (Artificial Intelligence, Machine Learning, Deep Learning, Foundation Models, LLMs, Generative AI, .. )
 * [Reflection on what I learned](https://github.com/jeffyu-DRSOA/AICampusChampions/wiki/Reflections-for-Module-1)
 
 ### Module 2: Generative AI
