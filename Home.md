@@ -10,7 +10,7 @@ My research focuses on the economic effects of financial reporting and disclosur
 
 ***
 
-Here you will find all my learning experiences from the [Summer 2026 program](https://github.com/jeffyu-DRSOA/AICampusChampions/wiki).
+Here you will find all my learning experiences from the [Summer 2026 program](https://github.com/UA-AI2S/AI-Champions/wiki).
 
 ### Module 1: AI Foundations
 
@@ -75,7 +75,8 @@ Here you will find all my learning experiences from the [Summer 2026 program](ht
 
 * [Summer 2026 AI Campus Champions Participants' Page](https://github.com/UA-AIFluency/CampusChampions/wiki/Summer-2026)
 * [AI Tools & Tutorials](https://github.com/UA-AI2S/AI-Champions/wiki/AI-Tools--&-Tutorials)
-
+* [Active Discussion Forums](https://github.com/UA-AI2S/AI-Champions/wiki/Active-Discussion-Forums)
+* [Program Development](https://github.com/UA-AI2S/AI-Champions/wiki/Program-Development)
 
 ![](https://github.com/jeffyu-DRSOA/AICampusChampions/blob/main/images/Mod1image.jpg)
 ***
