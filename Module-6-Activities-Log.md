@@ -34,7 +34,7 @@ imposing a mandate?
 
 **Guided reading questions — annotate answers as you go:** <br>
 *  **Q1:** Map the six workshop modules to the six levels of Bloom's Revised Taxonomy. For each module, identify the primary cognitive process level targeted and one learning objective verb from that module that matches the taxonomy's recommended verbs.
-* **Answer:**
+* **Answer:** Module 1 = Understand ("explain" foundational AI concepts such AI/ML/LLM and how they connect to each other); Module 2 = Apply ("apply" prompting methods such as few-shot or CoT to a task); Module 3 = Apply/Analyze ("design" a personal AI workflow to improve productivity); Module 4 = Analyze ("analyze" bias types, fostering critical thinking about AI); Module 5 = Evaluate ("evaluate" peer institutions' AI policies); Module 6 = Create ("design" an AI adoption initiative).
 
 * **Q2:** The original Bloom's taxonomy (Bloom, 1956) used nouns (Knowledge, Comprehension, Application...); Anderson & Krathwohl revised it to use verbs (Remember, Understand, Apply...). Why does the verb formulation produce more measurable learning objectives?
 * **Answer:** The verb formulation in the revised Taxonomy produces more measurable learning objectives because it shifts the focus from abstract categories to the specific mental operations or actions students are expected to perform. By using verbs such as Remember, Understand, Apply, Analyze, Evaluate, and Create, the framework aligns with the actual language teachers use when describing learning goals and instructional work. These verbs provide a concrete basis for determining the congruence between an objective, the classroom activity, and the assessment. This action-oriented approach allows educators to clearly identify what a student must demonstrate, thereby making the intended learning outcome observable and quantifiable.
@@ -43,7 +43,7 @@ imposing a mandate?
 * **Answer:** Meacognitive knowledge is knowledge about cognition in general as well as awareness of and knowledge about one’s own cognition, encompassing strategic knowledge, knowledge about cognitive tasks, and self-knowledge. An example of a learning outcome in my professional domain that targets metacognitive knowledge is: "I will evaluate my own instructional habits to identify personal cognitive biases and select appropriate strategies to mitigate them." This targets self-knowledge (awareness of one's own cognition and biases) and strategic knowledge (knowing which techniques to use to improve performance). 
 
 * **Q4:** When designing an AI literacy learning experience for your colleagues, at which Bloom's level would you start — and why? What evidence from this workshop's design would you cite to justify your choice?
-* **Answer:**
+* **Answer:** I would start at "Understand". A clear understanding of AI foundations, capabilities and limitations are necessary before my colleagues can apply AI tools effectively for inside-frontier tasks. This workshop's design justifies my choice: Module 1 starts with AI foundations and a concept map connecting the key concepts, before we perform structured tool comparison to identify AI capability and limitation patterns and applying prompt engineering to a real professional task.
 
 **Key terms — write your own definition after reading:** <br>
 | Term | Your definition (in yopur own words) |
