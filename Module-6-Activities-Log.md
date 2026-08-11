@@ -109,9 +109,9 @@ version you could say in 30 seconds to a provost in an elevator.
 | **Institutionally approved:** Y, as we only use University of Arizona approved Claude AI tools. |
 
 | SECTION 4 — ETHICAL SAFEGUARDS Risk, Safeguard mechanism,  Responsible party: |
-| :-- |
-| <br> |
-| <br> |
+| :-- |:-- |:-- |
+| **ETHICAL SAFEGUARDS Risk** |**Safeguard mechanism**|**Responsible party**|
+| **Hallucinated or technically incorrect accounting analysis** | Require human verification against the underlying financial statements, authoritative accounting knowledge, and/or independently calculated results before a prompt or AI output enters the shared bank or is used for instruction.| Each participating faculty member; workshop facilitator models the verification process.|
 | <br> |
 | <br> |
 
