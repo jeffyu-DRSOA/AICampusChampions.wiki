@@ -89,27 +89,28 @@ who does it, what resource is needed, and by what date.
 version you could say in 30 seconds to a provost in an elevator.
 
 **AI Adoption Initiative Design Canvas — complete all seven sections:**
-| SECTION 1 — PROBLEM STATEMENT (50 words max — be specific about the gap, the <br> population, and the scale): |
+| SECTION 1 — PROBLEM STATEMENT (50 words max — be specific about the gap, the population, and the scale): |
 | :-- |
 | Full-time School of Accountancy instructors vary substantially in AI fluency and currently lack a shared, tested method for using AI to structure multi-step financial statement analysis problems. A three-session train-the-trainer workshop will build common prompting vocabulary, tested prompts, verification habits, and reusable examples that faculty can adapt for their courses. |
 
 
-| SECTION 2 — TARGET AUDIENCE Role(s):, AI fluency (1–5):,  What they need:,  Key concern <br> they have: |
+| SECTION 2 — TARGET AUDIENCE Role(s):, AI fluency (1–5):,  What they need:,  Key concern they have: |
 | :-- |
 | **TARGET AUDIENCE Roles:** Full-time instructors in the Dhaliwal-Reddy School of Accountancy who teach intro to financial accounting, intermediate accounting, or financial statement analysis.|
 | **AI fluency (1–5):** approximately 1–5, with a mixed cohort intentionally spanning beginners through advanced users.  |
 | **What they need:** a common vocabulary for structured prompting; practice decomposing accounting-analysis tasks into multiple AI-supported steps; tested prompts they can adapt for students; methods for verifying AI outputs; and a repeatable process for refining prompts.|
 | **Key concerns they have:** hallucinations and inaccurate accounting analysis, inappropriate student dependence on AI, privacy/data exposure, and the additional time required to learn new tools. |
 
-| SECTION 3 — AI TOOLS AND APPROACH Tool,  Modality,  Rationale,  Data sensitivity, <br> Institutionally approved? Y/N/Pending: |
+| SECTION 3 — AI TOOLS AND APPROACH Tool,  Modality,  Rationale,  Data sensitivity, Institutionally approved? Y/N/Pending: |
 | :-- |
-| ** AI Tool:** Claude AI; **Modality:** text, tables and images |
+| **AI Tool:** Claude AI; |
+| **Modality:** text, tables and images |
 | **Rationale:** provides a practical environment for faculty to practice role specification, structured multi-step prompting, iterative refinement, comparison of outputs, and verification. It is also consistent with the AI tool identified in the prior workflow and unit guideline drafts.|
 | **Data sensitivity:** Low, because we use SEC filings/public company annual reports, and instructor-created case materials; faculty will not enter FERPA-protected student information.|
 | **Institutionally approved:** Y, as we only use University of Arizona approved Claude AI tools. |
 
 | SECTION 4 — ETHICAL SAFEGUARDS Risk, Safeguard mechanism,  Responsible party: |
-| :-- |:-- |:-- |
+| :-- | :-- | :-- |
 | **ETHICAL SAFEGUARDS Risk** |**Safeguard mechanism**|**Responsible party**|
 | **Hallucinated or technically incorrect accounting analysis** | Require human verification against the underlying financial statements, authoritative accounting knowledge, and/or independently calculated results before a prompt or AI output enters the shared bank or is used for instruction.| Each participating faculty member; workshop facilitator models the verification process.|
 | <br> |
