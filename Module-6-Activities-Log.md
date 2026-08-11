@@ -94,14 +94,14 @@ version you could say in 30 seconds to a provost in an elevator.
 | Full-time School of Accountancy instructors vary substantially in AI fluency and currently lack a shared, tested method for using AI to structure multi-step financial statement analysis problems. A three-session train-the-trainer workshop will build common prompting vocabulary, tested prompts, verification habits, and reusable examples that faculty can adapt for their courses. |
 
 
-| SECTION 2 — TARGET AUDIENCE Role(s):, AI fluency (1–5):,  What they need:,  Key concern they have: |
+| SECTION 2 — TARGET AUDIENCE: Role(s), AI fluency (1–5),  What they need,  Key concern they have |
 | :-- |
-| **TARGET AUDIENCE Roles:** Full-time instructors in the Dhaliwal-Reddy School of Accountancy who teach intro to financial accounting, intermediate accounting, or financial statement analysis.|
+| **TARGET AUDIENCE Role:** Full-time instructors in the Dhaliwal-Reddy School of Accountancy who teach intro to financial accounting, intermediate accounting, or financial statement analysis.|
 | **AI fluency (1–5):** approximately 1–5, with a mixed cohort intentionally spanning beginners through advanced users.  |
 | **What they need:** a common vocabulary for structured prompting; practice decomposing accounting-analysis tasks into multiple AI-supported steps; tested prompts they can adapt for students; methods for verifying AI outputs; and a repeatable process for refining prompts.|
 | **Key concerns they have:** hallucinations and inaccurate accounting analysis, inappropriate student dependence on AI, privacy/data exposure, and the additional time required to learn new tools. |
 
-| SECTION 3 — AI TOOLS AND APPROACH Tool,  Modality,  Rationale,  Data sensitivity, Institutionally approved? Y/N/Pending: |
+| SECTION 3 — AI TOOLS AND APPROACH: Tool,  Modality,  Rationale,  Data sensitivity, Institutionally approved? Y/N/Pending |
 | :-- |
 | **AI Tool:** Claude AI; |
 | **Modality:** text, tables and images |
@@ -109,28 +109,29 @@ version you could say in 30 seconds to a provost in an elevator.
 | **Data sensitivity:** Low, because we use SEC filings/public company annual reports, and instructor-created case materials; faculty will not enter FERPA-protected student information.|
 | **Institutionally approved:** Y, as we only use University of Arizona approved Claude AI tools. |
 
-| SECTION 4 — ETHICAL SAFEGUARDS Risk, Safeguard mechanism,  Responsible party: |
+| SECTION 4 — ETHICAL SAFEGUARDS: Risk, Safeguard mechanism, Responsible party|
 | :-- | 
 | **Risk:** Hallucination; **Safeguard mechanism:** require human verification against the underlying financial statements, authoritative accounting knowledge, and independently calculated results before a prompt or AI output enters the shared bank or is used for instruction. **Responsible party:** Each participating faculty member.|
 | **Risk:** Overreliance on one-shot AI answers; **Safeguard mechanism:** Make structured, multi-step prompting the workshop norm: define the task, provide relevant context, decompose the analysis, require intermediate outputs, and verify the final conclusion. **Responsible party:** Workshop facilitator and participants. |
 | **Risk:** Unclear accountability for AI-assisted teaching materials; **Safeguard mechanism:** Faculty remain responsible for the accuracy, appropriateness, accessibility, and completeness of anything they adopt; AI output is treated as a draft rather than an authoritative accounting source. **Responsible party:** Individual faculty member using the output. |
 
 
-| SECTION 5 — EQUITY CONSIDERATIONS - Population 1 who may benefit less or face higher <br> barriers, Adjustment: Population 2,  Adjustment: |
+| SECTION 5 — EQUITY CONSIDERATIONS: Population 1 who may benefit less or face higher barriers, Adjustment; Population 2,  Adjustment; |
 | :-- |
-| <br> |
-| <br> |
-| <br> |
-| <br> |
+| **Population 1: Faculty with AI fluency levels 1–2.** They may experience higher cognitive load by advanced prompting terminology. **Adjustment:** Begin with a common vocabulary and a worked financial-statement-analysis example; provide a reusable prompt template and allow participants to work in mixed-fluency pairs before independent practice. |
+| **Population 2: Advanced faculty (AI fluency 4–5).** They may perceive introductory activities as repetitive. **Adjustment:** Give advanced participants extension challenges, such as testing prompt robustness across companies, comparing alternative decomposition strategies, or mentoring a colleague. |
+| **Population 3: Faculty who face accessibility, language, or technology barriers when interacting with conversational AI.** Differences in interface familiarity, accessibility features, or confidence composing detailed prompts may reduce participation. **Adjustment:** Provide prompts and case materials in accessible, editable formats; allow extra practice time; demonstrate multiple ways to structure prompts; and pair participants strategically so that technical fluency does not determine access to the learning activity. |
 
-| SECTION 6 — SUCCESS METRICS Metric,  How measured,  Timeline,  Minimum acceptable <br> threshold: |
+| SECTION 6 — SUCCESS METRICS: Metric,  How measured,  Timeline,  Minimum acceptable threshold |
 | :-- |
-| <br> |
-| <br> |
-| <br> |
-| <br> |
+| **Metric 1:** Prompt-structuring skill **How measured:** Participants submit one financial-statement-analysis prompt before and after refinement; Facilitator compares whether the final prompt includes explicit task decomposition, context, desired output, and verification requirements. **Timeline:** Baseline in Session 1; final submission in Session 3. **Minimum threshold:** At least 80% of participants demonstrate improvement on at least three of the four dimensions. |
+| **Metric 2:** Ability to apply structured prompting to authentic accounting analysis **How measured:** Participants complete a practice case involving ratio analysis, footnote red-flag detection, or comparative statement analysis using a multi-step prompt sequence. **Timeline:** Sessions 1–2. **Minimum threshold:** At least 80% produce an AI-assisted analysis that identifies the relevant evidence and includes a human verification step before conclusion. |
+| **Metric 3:** Tested prompt-bank contribution **How measured:** Count prompts that participants have actually tested, revised, and documented with intended use, inputs, expected output, limitations, and verification notes. **Timeline:** End of Session 3. **Minimum threshold:** At least 2 tested prompts per participant, producing a shared bank of at least 12 prompts for a six-person cohort. |
+| **Metric 4:** Confidence using AI for financial-statement-analysis workflows **How measured:** Five-point pre/post self-assessment covering structured prompting, output verification, and appropriate data handling. **Timeline:** Before Session 1 and immediately after Session 3. **Minimum threshold:** Average cohort confidence increases by at least 1 point on the five-point scale. |
+| **Metric 5:** Faculty readiness to transfer learning to courses **How measured:** Participants identify one course activity where a tested prompt or prompting workflow could be incorporated and describe the required human-verification checkpoint. **Timeline:** Session 3. **Minimum threshold:** At least 80% of participants leave with one documented course application. |
+| **Metric 6:** Participant satisfaction and perceived usefulness **How measured:** Short post-workshop survey measuring relevance, pacing, differentiation by AI fluency, and usefulness of the shared prompt bank. **Timeline:** Immediately after Session 3. **Minimum threshold:** At least 80% rate the workshop series as useful or very useful. |
 
-| SECTION 7 — ROLLOUT: FIRST THREE STEPS Step 1: What,  Who, Resource needed, By <br> when:,  Step 2: What, Who, Resource needed, By when:,  Step 3: What, Who, Resource needed, <br> By when: |
+| SECTION 7 — ROLLOUT: FIRST THREE STEPS Step 1: What,  Who, Resource needed, By when:,  Step 2: What, Who, Resource needed, By when:,  Step 3: What, Who, Resource needed, By when: |
 | :-- |
 | <br> |
 | <br> |
