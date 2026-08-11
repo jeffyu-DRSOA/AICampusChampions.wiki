@@ -91,15 +91,15 @@ version you could say in 30 seconds to a provost in an elevator.
 **AI Adoption Initiative Design Canvas — complete all seven sections:**
 | SECTION 1 — PROBLEM STATEMENT (50 words max — be specific about the gap, the <br> population, and the scale): |
 | :-- |
-| <br> |
-| <br> |
-| <br> |
+| Full-time School of Accountancy instructors vary substantially in AI fluency and currently lack a shared, tested method for using AI to structure multi-step financial statement analysis problems. A three-session train-the-trainer workshop will build common prompting vocabulary, tested prompts, verification habits, and reusable examples that faculty can adapt for their courses. |
+
 
 | SECTION 2 — TARGET AUDIENCE Role(s):, AI fluency (1–5):,  What they need:,  Key concern <br> they have: |
 | :-- |
-| <br> |
-| <br> |
-| <br> |
+| **Roles:** Full-time instructors in the Dhaliwal-Reddy School of Accountancy who teach intro to financial accounting, intermediate accounting, or financial statement analysis.|
+| **AI fluency (1–5):** approximately 1–5, with a mixed cohort intentionally spanning beginners through advanced users.  |
+| **What they need:** a common vocabulary for structured prompting; practice decomposing accounting-analysis tasks into multiple AI-supported steps; tested prompts they can adapt for students; methods for verifying AI outputs; and a repeatable process for refining prompts.|
+| **Key concerns:** hallucinations and inaccurate accounting analysis, inappropriate student dependence on AI, privacy/data exposure, and the additional time required to learn new tools. |
 
 | SECTION 3 — AI TOOLS AND APPROACH Tool,  Modality,  Rationale,  Data sensitivity, <br> Institutionally approved? Y/N/Pending: |
 | :-- |
