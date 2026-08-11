@@ -96,17 +96,17 @@ version you could say in 30 seconds to a provost in an elevator.
 
 | SECTION 2 — TARGET AUDIENCE Role(s):, AI fluency (1–5):,  What they need:,  Key concern <br> they have: |
 | :-- |
-| **Roles:** Full-time instructors in the Dhaliwal-Reddy School of Accountancy who teach intro to financial accounting, intermediate accounting, or financial statement analysis.|
+| **TARGET AUDIENCE Roles:** Full-time instructors in the Dhaliwal-Reddy School of Accountancy who teach intro to financial accounting, intermediate accounting, or financial statement analysis.|
 | **AI fluency (1–5):** approximately 1–5, with a mixed cohort intentionally spanning beginners through advanced users.  |
 | **What they need:** a common vocabulary for structured prompting; practice decomposing accounting-analysis tasks into multiple AI-supported steps; tested prompts they can adapt for students; methods for verifying AI outputs; and a repeatable process for refining prompts.|
-| **Key concerns:** hallucinations and inaccurate accounting analysis, inappropriate student dependence on AI, privacy/data exposure, and the additional time required to learn new tools. |
+| **Key concerns they have:** hallucinations and inaccurate accounting analysis, inappropriate student dependence on AI, privacy/data exposure, and the additional time required to learn new tools. |
 
 | SECTION 3 — AI TOOLS AND APPROACH Tool,  Modality,  Rationale,  Data sensitivity, <br> Institutionally approved? Y/N/Pending: |
 | :-- |
-| <br> |
-| <br> |
-| <br> |
-| <br> |
+| ** AI Tool:** Claude AI; **Modality:** text, tables and images |
+| **Rationale:** provides a practical environment for faculty to practice role specification, structured multi-step prompting, iterative refinement, comparison of outputs, and verification. It is also consistent with the AI tool identified in the prior workflow and unit guideline drafts.|
+| **Data sensitivity:** Low, because we use SEC filings/public company annual reports, and instructor-created case materials; faculty will not enter FERPA-protected student information.|
+| **Institutionally approved:** Y, as we only use University of Arizona approved Claude AI tools. |
 
 | SECTION 4 — ETHICAL SAFEGUARDS Risk, Safeguard mechanism,  Responsible party: |
 | :-- |
