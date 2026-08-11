@@ -110,11 +110,11 @@ version you could say in 30 seconds to a provost in an elevator.
 | **Institutionally approved:** Y, as we only use University of Arizona approved Claude AI tools. |
 
 | SECTION 4 — ETHICAL SAFEGUARDS Risk, Safeguard mechanism,  Responsible party: |
-| :-- | :-- | :-- |
-| **ETHICAL SAFEGUARDS Risk** |**Safeguard mechanism**|**Responsible party**|
-| **Hallucinated or technically incorrect accounting analysis** | Require human verification against the underlying financial statements, authoritative accounting knowledge, and/or independently calculated results before a prompt or AI output enters the shared bank or is used for instruction.| Each participating faculty member; workshop facilitator models the verification process.|
-| <br> |
-| <br> |
+| :-- | 
+| **Risk:** Hallucination; **Safeguard mechanism:** require human verification against the underlying financial statements, authoritative accounting knowledge, and independently calculated results before a prompt or AI output enters the shared bank or is used for instruction. **Responsible party:** Each participating faculty member.|
+| **Risk:** Overreliance on one-shot AI answers; **Safeguard mechanism:** Make structured, multi-step prompting the workshop norm: define the task, provide relevant context, decompose the analysis, require intermediate outputs, and verify the final conclusion. **Responsible party:** Workshop facilitator and participants. |
+| **Risk:** Unclear accountability for AI-assisted teaching materials; **Safeguard mechanism:** Faculty remain responsible for the accuracy, appropriateness, accessibility, and completeness of anything they adopt; AI output is treated as a draft rather than an authoritative accounting source. **Responsible party:** Individual faculty member using the output. |
+
 
 | SECTION 5 — EQUITY CONSIDERATIONS - Population 1 who may benefit less or face higher <br> barriers, Adjustment: Population 2,  Adjustment: |
 | :-- |
