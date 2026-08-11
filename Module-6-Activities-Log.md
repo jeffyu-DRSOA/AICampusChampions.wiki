@@ -111,7 +111,7 @@ version you could say in 30 seconds to a provost in an elevator.
 
 | SECTION 4 — ETHICAL SAFEGUARDS: Risk, Safeguard mechanism, Responsible party|
 | :-- | 
-| **Risk:** Hallucination; **Safeguard mechanism:** require human verification against the underlying financial statements, authoritative accounting knowledge, and independently calculated results before a prompt or AI output enters the shared bank or is used for instruction. **Responsible party:** Each participating faculty member.|
+| **Risk:** Hallucination; **Safeguard mechanism:** require human verification against the underlying financial statements, authoritative accounting knowledge, and independently calculated results before a prompt or AI output enters the shared bank or is used for instruction. **Responsible party:** Each participating faculty member; workshop facilitator models the verification process.|
 | **Risk:** Overreliance on one-shot AI answers; **Safeguard mechanism:** Make structured, multi-step prompting the workshop norm: define the task, provide relevant context, decompose the analysis, require intermediate outputs, and verify the final conclusion. **Responsible party:** Workshop facilitator and participants. |
 | **Risk:** Unclear accountability for AI-assisted teaching materials; **Safeguard mechanism:** Faculty remain responsible for the accuracy, appropriateness, accessibility, and completeness of anything they adopt; AI output is treated as a draft rather than an authoritative accounting source. **Responsible party:** Individual faculty member using the output. |
 
@@ -124,27 +124,22 @@ version you could say in 30 seconds to a provost in an elevator.
 
 | SECTION 6 — SUCCESS METRICS: Metric,  How measured,  Timeline,  Minimum acceptable threshold |
 | :-- |
-| **Metric 1:** Prompt-structuring skill **How measured:** Participants submit one financial-statement-analysis prompt before and after refinement; Facilitator compares whether the final prompt includes explicit task decomposition, context, desired output, and verification requirements. **Timeline:** Baseline in Session 1; final submission in Session 3. **Minimum threshold:** At least 80% of participants demonstrate improvement on at least three of the four dimensions. |
-| **Metric 2:** Ability to apply structured prompting to authentic accounting analysis **How measured:** Participants complete a practice case involving ratio analysis, footnote red-flag detection, or comparative statement analysis using a multi-step prompt sequence. **Timeline:** Sessions 1–2. **Minimum threshold:** At least 80% produce an AI-assisted analysis that identifies the relevant evidence and includes a human verification step before conclusion. |
-| **Metric 3:** Tested prompt-bank contribution **How measured:** Count prompts that participants have actually tested, revised, and documented with intended use, inputs, expected output, limitations, and verification notes. **Timeline:** End of Session 3. **Minimum threshold:** At least 2 tested prompts per participant, producing a shared bank of at least 12 prompts for a six-person cohort. |
-| **Metric 4:** Confidence using AI for financial-statement-analysis workflows **How measured:** Five-point pre/post self-assessment covering structured prompting, output verification, and appropriate data handling. **Timeline:** Before Session 1 and immediately after Session 3. **Minimum threshold:** Average cohort confidence increases by at least 1 point on the five-point scale. |
-| **Metric 5:** Faculty readiness to transfer learning to courses **How measured:** Participants identify one course activity where a tested prompt or prompting workflow could be incorporated and describe the required human-verification checkpoint. **Timeline:** Session 3. **Minimum threshold:** At least 80% of participants leave with one documented course application. |
-| **Metric 6:** Participant satisfaction and perceived usefulness **How measured:** Short post-workshop survey measuring relevance, pacing, differentiation by AI fluency, and usefulness of the shared prompt bank. **Timeline:** Immediately after Session 3. **Minimum threshold:** At least 80% rate the workshop series as useful or very useful. |
+| **Metric 1:** Prompt-structuring skill; **How measured:** Participants submit one financial-statement-analysis prompt before and after refinement; Facilitator compares whether the final prompt includes explicit task decomposition, context, desired output, and verification requirements. **Timeline:** Baseline in Session 1; final submission in Session 3. **Minimum threshold:** At least 80% of participants demonstrate improvement on at least three of the four dimensions. |
+| **Metric 2:** Ability to apply structured prompting to authentic accounting analysis; **How measured:** Participants complete a practice case involving ratio analysis, footnote red-flag detection, or comparative statement analysis using a multi-step prompt sequence. **Timeline:** Sessions 1–2. **Minimum threshold:** At least 80% produce an AI-assisted analysis that identifies the relevant evidence and includes a human verification step before conclusion. |
+| **Metric 3:** Tested prompt-bank contribution; **How measured:** Count prompts that participants have actually tested, revised, and documented with intended use, inputs, expected output, limitations, and verification notes. **Timeline:** End of Session 3. **Minimum threshold:** At least 2 tested prompts per participant, producing a shared bank of at least 12 prompts for a six-person cohort. |
+| **Metric 4:** Confidence using AI for financial-statement-analysis workflows; **How measured:** Five-point pre/post self-assessment covering structured prompting, output verification, and appropriate data handling. **Timeline:** Before Session 1 and immediately after Session 3. **Minimum threshold:** Average cohort confidence increases by at least 1 point on the five-point scale. |
+| **Metric 5:** Faculty readiness to transfer learning to courses; **How measured:** Participants identify one course activity where a tested prompt or prompting workflow could be incorporated and describe the required human-verification checkpoint. **Timeline:** Session 3. **Minimum threshold:** At least 80% of participants leave with one documented course application. |
+| **Metric 6:** Participant satisfaction and perceived usefulness; **How measured:** Short post-workshop survey measuring relevance, pacing, differentiation by AI fluency, and usefulness of the shared prompt bank. **Timeline:** Immediately after Session 3. **Minimum threshold:** At least 80% rate the workshop series as useful or very useful. |
 
 | SECTION 7 — ROLLOUT: FIRST THREE STEPS Step 1: What,  Who, Resource needed, By when:,  Step 2: What, Who, Resource needed, By when:,  Step 3: What, Who, Resource needed, By when: |
 | :-- |
-| <br> |
-| <br> |
-| <br> |
-| <br> |
-| <br> |
-| <br> |
+| **Step 1: Build and test the workshop starter kit.** Create a short baseline prompt/refinement exercise, one public financial-statement-analysis case, the structured prompting template, a human-verification checklist, and a draft shared prompt-bank format. Test the materials personally using the approved AI environment. **Who:** Initiative facilitator/accounting faculty lead. **Resource needed:** U of A approved Gen AI access, public financial statements,  and shared editable document. **By when:** August 19, 2026. |
+| **Step 2: Recruit a small pilot cohort and collect baseline information.** Invite approximately 6–10 full-time School of Accountancy instructors representing different AI fluency levels; ask participants to complete a brief pre-workshop survey and submit one existing financial-statement-analysis prompt for the before/after exercise. **Who:** Initiative facilitator. **Resource needed:** Email invitation, short survey, baseline prompt template, and calendar invitations. **By when:** August 24, 2026. |
+| **Step 3: Conduct Session 1: Shared vocabulary and prompt decomposition.** Faculty practice transforming one-shot questions into structured, multi-step prompts using a financial statement analysis case. Introduce the prompt bank, human-verification checkpoints, and the individual before/after refinement assignment. **Who:** Initiative facilitator, with participants working individually and in mixed-fluency pairs. **Resource needed:** Workshop starter kit, public financial statements, approved AI tool, projector/shared workspace, and approximately 90 minutes. **By when:** August 31, 2026. |
 
-| 30-SECOND ELEVATOR PITCH (50 words max — write it last): |
+| 30-SECOND ELEVATOR PITCH (50 words max) |
 | :-- |
-| <br> |
-| <br> |
-| <br> |
+| This three-session initiative helps accounting faculty move beyond one-shot AI questions toward structured, verifiable workflows for financial statement analysis. Faculty practice ratio analysis, footnote red-flag detection, and comparative analysis, build a shared bank of tested prompts, and document before-and-after refinements they can adapt for their courses.|
 
 
 ### Task 2: Stakeholder Communication — One-Page Introduction [30 min]
