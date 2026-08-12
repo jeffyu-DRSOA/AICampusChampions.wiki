@@ -200,42 +200,34 @@ version you could say in 30 seconds to a provost in an elevator.
 8. Write one genuine open question for your peer — something you do not understand about the design or a risk you perceive that is not addressed.
 9. Post your feedback before the synchronous session. Your peer will bring your feedback to the design studio.
 
-**Peer Review Form — Reviewer name: ___ Initiative reviewed (title): ___** <br>
-| DIMENSION 1 — PROBLEM CLARITY Score (1–5): ___.  Evidence from the canvas (specific <br> quote or reference): Concrete suggestion for improvement: |
+**Peer Review Form — Reviewer name: **Jeff Yu**; Initiative reviewed (title): AI Adoption Initiative Design Canvas** <br>
+*I posted my Module 6 Task 1 Initiative Design Canvas after the synchronous session and did not receive any peer invitation to exchange Canvas review, so I did a self-review using the same rubric, following the best-practice recommendation* 
+| **DIMENSION 1 — PROBLEM CLARITY Score (1–5):** 4 |
 | :-- |
-| <br> |
-| <br> |
-| <br> |
-| <br> |
+| **Evidence from the canvas:** The problem statement is specific and bounded (lacking a shared, tested method for using AI to structure multi-step FSA problems), which is recognizable to its target audience of full-time instructors who teach financial accounting. |
+| **Concrete suggestion for improvement:** Space permitting, a concrete example of the problem may make it more recognizable to the target audience.  |
 
 
-| DIMENSION 2 — EVIDENCE-DESIGN ALIGNMENT Score (1–5): ___. Evidence from the canvas: <br> Concrete suggestion (which workshop reading or finding could strengthen this section): |
+| **DIMENSION 2 — EVIDENCE-DESIGN ALIGNMENT Score (1–5):** 3 |
 | :-- |
-| <br> |
-| <br> |
-| <br> |
+| **Evidence from the canvas:** Tool selection considers data sensitivity and institutional approval (Module 5 Governance & Policy); Discussion of risks and safeguard mechanisms are grounded in evidence from Module 2 (e.g., Hallucination, one-shot vs COT), Module 3 (e.g.,Human in the loop) and Module 5 (e.g., risk management and AI governance). |
+| **Concrete suggestion for improvement:** Utilize Bloom's Revised Taxonomy in Module 6 readings as pedagogical spine to guide the progression of the AI literacy learning experience, following the example of this six-module workshop.  |
+
+| **DIMENSION 3 — EQUITY TREATMENT Score (1–5):** 5 |  
+| :-- |
+| **Evidence from the canvas:** Section 5 considers 3 populations that may benefit less: faculty with low AI fluency levels, advanced AI users and faculty who face accessibility, language, or technology barriers, with concrete adjustments per population |
+| **Concrete suggestion for improvement:** Consider involving a student representative to reflect the perspective of students. |
+
+| **DIMENSION 4 — FEASIBILITY Score (1–5): ** 4 |
+| :-- |
+| **Evidence from the canvas:** In Section 7, Step 1 is executable this week with minimal resources (publicly available financial statements, university approved AI tools, shared editable document via Box); Steps 2 and 3 have achievable timelines and require realistic resources. |
+| **Concrete suggestion for improvement:** For Step 3, finding a convenience time and workspace that work for every invited faculty during the first week of the semester can be challenging. Consider moving Session 1 to a few days before the first day of the class.|
+
+
+| OPEN QUESTION (a risk I perceive): |
+| :-- |
 | <br> |
 
-| DIMENSION 3 — EQUITY TREATMENT Score (1–5): ___.  Evidence from the canvas: Concrete <br> suggestion (which population or equity dimension is under-addressed): |
-| :-- |
-| <br> |
-| <br> |
-| <br> |
-| <br> |
-
-| DIMENSION 4 — FEASIBILITY Score (1–5): ___.  Evidence from the canvas (specific step you <br> are evaluating): Concrete suggestion (what resource or dependency is missing): |
-| :-- |
-| <br> |
-| <br> |
-| <br> |
-| <br> |
-
-| OPEN QUESTION for your peer (something you genuinely do not understand or a risk you <br> perceive): |
-| :-- |
-| <br> |
-| <br> |
-| <br> |
-| <br> |
 
 
 
