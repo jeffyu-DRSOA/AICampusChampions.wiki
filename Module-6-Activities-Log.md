@@ -224,10 +224,9 @@ version you could say in 30 seconds to a provost in an elevator.
 | **Concrete suggestion for improvement:** For Step 3, finding a convenience time and workspace that work for every invited faculty during the first week of the semester can be challenging. Consider moving Session 1 to a few days before the first day of the class.|
 
 
-| OPEN QUESTION (a risk I perceive): |
+| OPEN QUESTION (from Claude.ai as the peer reviewer): |
 | :-- |
-| <br> |
-
+| Section 3 says data sensitivity is "Low" because you're using only SEC filings and public annual reports — but Section 2 lists intro financial accounting, intermediate accounting, and financial statement analysis instructors as the target audience, and several of your Section 6 metrics (baseline prompts, before/after submissions, the shared prompt bank) ask participants to submit "one existing financial-statement-analysis prompt" from their own practice. How do you know those existing prompts don't already contain student-submitted work, a real case a participant built from a client engagement, or other non-public material? Nothing in Section 3 or Section 4 describes a screening step before a participant's own prompt enters the shared bank — your verification safeguard (Section 4) checks the AI's output for hallucination, but I don't see a parallel check on the input data participants bring with them. Given that the recruiting step (Section 7, Step 2) explicitly asks people to submit a prompt they already have on hand, rather than one you've pre-vetted, what stops a well-meaning participant from pasting in something more sensitive than a 10-K excerpt? |
 
 
 
