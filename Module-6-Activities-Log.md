@@ -313,5 +313,5 @@ version you could say in 30 seconds to a provost in an elevator.
 | **Four annotated existing connections:** Artificial Intelligence → Machine Learning: Many AI systems rely on machine learning algorithms that are trained with labeled data (Buolamwini & Gebru, 2018, p1); Machine Learning → Deep Learning: Deep learning is a specialized methodology and an emerging paradigm within the broader history of building machine learning systems [Bommasani et al., 2021, p.3]; Foundation Model → LLM: all frontier LLMs are foundation models [Bommasani et al., 2021, p.3]; Generative AI → Large Language Model (LLM): Large language models are a core component of generative AI  [Noy and Zhang, 2023, p.1] |
 | **Two new connections linking technical dimensions (Modules 1–2) to ethical/governance dimensions (Modules 4–5):** LLM → Bias Encoding: LLMs trained on web text inherit societal biases [Caliskan et al., 2017]; Foundation Model → Governance: NIST AI RMF applies to deployers of foundation models, including universities [NIST, 2023] |
 
-**Revised Concept Map for Week 6**
+**Revised Concept Map for Week 6:** created using Gemini Notebook
 <img width="1536" height="2752" alt="ConceptMap_Week6_JeffYu" src="https://github.com/user-attachments/assets/313661dc-69fa-4a3f-b4bb-2c25f15b14c6" />
