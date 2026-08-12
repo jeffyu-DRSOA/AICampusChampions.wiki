@@ -144,7 +144,6 @@ version you could say in 30 seconds to a provost in an elevator.
 
 ### Task 2: Stakeholder Communication — One-Page Introduction [30 min]
 
-
 **Step-by-step instructions:** <br>
 1. Choose your format: professional email (recommended, 200–250 words), one-page brief, or informal flyer.
 2. Identify your specific recipient: a named colleague (or role) who does not know about your initiative and is likely skeptical but open.
@@ -157,51 +156,39 @@ version you could say in 30 seconds to a provost in an elevator.
 
 
 **Communication Structure Template:** <br>
-| FORMAT: [ ] Email [ ] Brief [ ] Flyer,  RECIPIENT (role description): ___________________ |
+| FORMAT: [ ] Email [x] Brief [ ] Flyer |
 | :-- |
-| <br> |
+| **RECIPIENT** (role description): Janee Johnson, Associate Director, Dhaliwal-Reddy School of Accountancy |
 
 | HOOK — the problem my audience already feels (1–2 sentences, NO mention of AI yet): |
 | :-- |
-| <br> |
-| <br> |
+| Faculty are increasingly encountering AI in their teaching, but many of us are still figuring out what good use actually looks like. The challenge is not simply learning another technology; it is knowing how to use it without sacrificing accounting judgment, accuracy, or instructional quality.|
  
 | INITIATIVE DESCRIPTION (3 sentences maximum — what, for whom, why now): |
 | :-- |
-| <br> |
-| <br> |
-| <br> |
+| I propose a three-session workshop for full-time School of Accountancy instructors with different levels of AI experience. Faculty will practice turning financial statement analysis questions into clear, multi-step prompts using cases involving ratio analysis, footnote red flags, and comparative statements, then test and refine those prompts together. The goal is to give faculty a practical starting point, a shared bank of tested prompts, and a repeatable process they can adapt for their own courses as AI use becomes increasingly relevant to accounting education. |
  
-
-| ANTICIPATED OBJECTION (the concern my audience is most likely to have): MY RESPONSE <br> (honest, not dismissive): |
+| ANTICIPATED OBJECTION (the concern my audience is most likely to have): MY RESPONSE (honest, not dismissive): |
 | :-- |
-| <br> |
-| <br> |
-| <br> |
-| <br> |
-| <br> |
-
+| The most likely concern is time commitment: faculty already have full teaching, research, and service responsibilities, and another professional-development initiative can feel like one more obligation. That is why the pilot is intentionally small and focused on immediately useful teaching tasks rather than broad AI training; participants will leave with materials they can actually reuse, and the initiative can be adjusted based on what faculty find worthwhile. |
 
 | CALL TO ACTION (specific, low-stakes, takes < 15 minutes for the recipient): |
 | :-- |
-| <br> |
-| <br> |
+| Could you spend 10 minutes reviewing this proposal and reply with either **“pilot”** if you are comfortable with me developing the first-session materials, or **“revise”** with any one concern you would like addressed before I proceed? |
 
 | FULL COMMUNICATION DRAFT (word count at end: ___ / 200–250): |
 | :-- |
-| <br> |
-| <br> |
-| <br> |
-| <br> |
-| <br> |
-| <br> |
-| <br> |
-| <br> |
-| <br> |
-| <br> |
-| <br> |
-| <br> |
+| **# Brief: Building Faculty Readiness for AI-Supported Financial Statement Analysis** |
+| **To:** Janee Johnson, Associate Director, School of Accountancy  |
+| **Subject:** A small pilot to build faculty confidence with AI in financial accounting |
 
+|Faculty are increasingly encountering AI in their teaching, but many of us are still figuring out what good use actually looks like. The challenge is not simply learning another technology; it is knowing how to use it without sacrificing accounting judgment, accuracy, or instructional quality. |
+
+| I propose a three-session workshop for full-time School of Accountancy instructors with different levels of AI experience. Faculty will practice turning financial statement analysis questions into clear, multi-step prompts using cases involving ratio analysis, footnote red flags, and comparative statements, then test and refine those prompts together. The goal is to give faculty a practical starting point, a shared bank of tested prompts, and a repeatable process they can adapt for their own courses as AI use becomes increasingly relevant to accounting education.|
+
+| The most likely concern is time: faculty already have full teaching, research, and service responsibilities, and another professional-development initiative can feel like one more obligation. That is why the pilot is intentionally small and focused on immediately useful teaching tasks rather than broad AI training; participants will leave with materials they can actually reuse, and the initiative can be adjusted based on what faculty find worthwhile. |
+
+|**Requested next step:** Could you spend 10 minutes reviewing this proposal and reply with either **“pilot”** if you are comfortable with me developing the first-session materials, or **“revise”** with any one concern you would like addressed before I proceed? |
 
 
 ### Task 3: Peer Initiative Review — Four-Dimension Rubric [30 min]
