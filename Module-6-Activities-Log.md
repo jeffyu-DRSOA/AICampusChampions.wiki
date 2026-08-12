@@ -255,7 +255,7 @@ version you could say in 30 seconds to a provost in an elevator.
 10. Add at least 2 new connections linking technical dimensions (Modules 1–2) to ethical/governance dimensions (Modules 4–5).
 11. Export the revised map with a new filename: 'ConceptMap_Week6_YourName.png'. Post both the Week 1 and Week 6 versions to the forum.
 
-**90-Day AI Campus Champion Action Plan: Faculty AI Literacy Initiative ** <br>
+**90-Day AI Campus Champion Action Plan: Faculty AI Literacy Initiative** <br>
 **Initiative:** Three-session AI literacy workshop for School of Accountancy faculty focused on structured, multi-step prompting for financial statement analysis.
 | DAYS 1–30 — Build and Test With Existing Resources: |
 | :-- |
