@@ -1,4 +1,4 @@
-## Notes from Reading 1
+## Notes from Reading 1: On the Opportunities and Risks of Foundation Models (Bommasani et al., 2021)
 
 **Guided reading questions:**
 
@@ -31,7 +31,7 @@ Answer: The capability on "Language" is most directly relevant to work in my pro
 | **Emergence** | Complex behavior of a foundation model that were not explicitly programmed by developers but implicitly induced by the algorithm based on data.  | 
 | **Homogenization** | A single foundation model serves as the universal baseline powering a wide range of downstream tasks. | 
 
-## Notes from Reading 2
+## Notes from Reading 2: [Stanford HAI AI Index 2025](https://hai.stanford.edu/assets/files/hai_ai_index_report_2025.pdf) — Executive Summary
 
 **What to look for as you read:**
 
