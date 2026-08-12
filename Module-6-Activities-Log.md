@@ -263,12 +263,10 @@ version you could say in 30 seconds to a provost in an elevator.
 | **Dates:** August 17 to August 24, 2026   |
 | **Collaborator:** Katie Maxwell |
 | **Resource needed:** Existing institutionally approved AI tool, public-company financial statements/SEC filings, existing Module 3 workflow canvas, Module 5 AI-use guideline, and a shared editable prompt-bank document. |
-| <br> |
 | **Action 2:** Create and test the initial prompt bank: develop at least six candidate prompts and test each through the complete workflow: provide context, break the task into steps, require assumptions/intermediate outputs, review the result, and document limitations. |
 | **Dates:** August 25 to September 4, 2026  |
 | **Collaborator:** Katie Maxwell |
 | **Resource needed:** Three public financial-statement cases covering ratio analysis, footnote red-flag detection, and comparative statement analysis. |
-| <br> |
 | **Barrier:** Limited time to develop materials alongside normal teaching responsibilities. | 
 | **Planned response:** Keep the first pilot deliberately small, reuse existing course materials and public filings, and prioritize only the materials required for the three sessions rather than building a comprehensive AI curriculum. |
 
@@ -280,13 +278,11 @@ version you could say in 30 seconds to a provost in an elevator.
 | **Collaborator:** Janee Johnson, Associate Director |
 | **Conversations to initiate:** Discuss the pilot's purpose, appropriate faculty participants, scheduling, and how it fits existing teaching-development priorities; confirm whether Janee has concerns about scope or timing.|
 | **Resource needed:** Faculty invitation, three-session calendar schedule, workshop materials, shared prompt bank, and meeting space. |
-| <br> |
 | **Action 2:** Collect and review pilot evidence: Measure changes in prompting skill, confidence, ability to verify AI output, and readiness to adapt a tested prompt for a course. |
 | **Dates:** September 21 to October 9, 2026 |
 | **Collaborator:** Janee Johnson, Associate Director |
 | **Conversations to initiate:** Review early faculty reactions, discuss whether the workshop is addressing a genuine teaching need, and identify what would need to change before offering it more broadly.|
 | **Resource needed:** Short pre- and post-pilot survey, before/after prompt-refinement submissions, prompt-bank template, and participant feedback form. |
-| <br> |
 | **Barrier:** Faculty may perceive the workshop as another mandatory technology initiative rather than useful professional development.| 
 | **Planned response:** Position participation around practical accounting teaching problems (not AI technology) and use participant feedback and concrete before/after prompts to demonstrate immediate value. |
 
@@ -298,13 +294,11 @@ version you could say in 30 seconds to a provost in an elevator.
 | **Collaborator:** Jayanthi Sunder, Director  |
 | **Conversations to initiate:** Share pilot results and examples of successful prompt refinements; discuss whether the initiative should become a recurring School of Accountancy teaching-development offering and what level of institutional support would be appropriate.|
 | **Resource needed:** Pilot evaluation results, tested prompt bank, revised workshop materials, and a shared faculty repository. |
-| <br> |
 | **Action 2:** Define the next-stage implementation and faculty adoption pathway: Develop a practical pathway for repeating the workshop and expanding the tested prompt collection while maintaining safeguards around accuracy, privacy, and faculty accountability. |
 | **Dates:** October 26 to November 9, 2026 |
 | **Collaborator:** Jayanthi Sunder, Director  |
 | **Conversations to initiate:** Discuss a second faculty cohort, possible integration with existing faculty-development activities, ownership of the prompt bank, and expectations for future review and maintenance.|
 | **Resource needed:** One-page pilot summary, revised workshop plan, faculty prompt bank, and proposed schedule for the next offering. |
-| <br> |
 | **Barrier:** Moving from a successful small pilot to a sustainable initiative may create expectations for broader training before the approach is mature.| 
 | **Planned response:** Recommend measured expansion as follows: repeat the refined three-session pilot first, use evidence from successive cohorts to improve it, and expand only when the prompt bank and verification practices demonstrate consistent value. |
 
