@@ -66,7 +66,7 @@ Here you will find all my learning experiences from the [Summer 2026 program](ht
 **Products:**
 
 * [**Tasks: Notes and Answers**](https://github.com/jeffyu-DRSOA/AICampusChampions/wiki/Module-6-Activities-Log)
-
+* [**Revised Concept Map**](https://github.com/jeffyu-DRSOA/AICampusChampions/blob/main/images/ConceptMap_Week6_JeffYu.png), created using Gemini Notebook. 
 
 ****
 
