@@ -38,7 +38,7 @@ Here you will find all my learning experiences from the [Summer 2026 program](ht
 **Products:**
 
 * [**Tasks: Notes and Answers**](https://github.com/jeffyu-DRSOA/AICampusChampions/wiki/Module-3-Activities-Log)
-
+* [**7-step AI Workflow Canvas**](https://github.com/jeffyu-DRSOA/AICampusChampions/blob/main/images/7-Step_AI_Workflow_canvas.png), created using Notebook LLM. 
 
 ### Module 4: Critical Thinking About AI
 
