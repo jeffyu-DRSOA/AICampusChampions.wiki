@@ -12,6 +12,10 @@ My research focuses on the economic effects of financial reporting and disclosur
 
 Here you will find all my learning experiences from the [Summer 2026 program](https://github.com/UA-AI2S/AI-Champions/wiki).
 
+### Capstone Project
+
+[**Capstone Project**](https://github.com/jeffyu-DRSOA/AICampusChampions/wiki/Capstone-Project)
+
 ### Module 1: AI Foundations
 
 [**Learning materials**](https://github.com/UA-AI2S/AI-Champions/wiki/Module-1:-AI-Foundations)
@@ -67,6 +71,7 @@ Here you will find all my learning experiences from the [Summer 2026 program](ht
 
 * [**Tasks: Notes and Answers**](https://github.com/jeffyu-DRSOA/AICampusChampions/wiki/Module-6-Activities-Log)
 * [**Revised Concept Map**](https://github.com/jeffyu-DRSOA/AICampusChampions/blob/main/images/ConceptMap_Week6_JeffYu.png), created using Gemini Notebook. 
+
 
 ****
 
