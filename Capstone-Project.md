@@ -46,7 +46,7 @@ Artifacts and learning from prior modules have helped shape my initiative design
 
 Learning objective: Construct a decomposed FSA prompt with a human verification step.
 
-Faculty begin by watching how a zero-shot prompt (e.g., “summarize this company’s liquidity position”) can be decomposed into multiple steps, then practice the same decomposition themselves for a core FSA task. The structuring prompting includes: (1) asking AI to state assumptions and identify the missing information it needs before proceeding; (2) building a structured multi-step prompt sequence that specifies context, role, task sequence, constraints, intermediate outputs, and a verification step**.**
+Faculty begin by watching how a zero-shot prompt (e.g., “summarize this company’s liquidity position”) can be decomposed into multiple steps, then practice the same decomposition themselves for a core FSA task. The structuring prompting includes: (1) asking AI to state assumptions and identify the missing information it needs before proceeding; (2) building a structured multi-step prompt sequence that specifies context, role, task sequence, constraints, intermediate outputs, and a verification step.
 
 **Session 2: Practice, Test, and Verify**
 
